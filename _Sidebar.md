@@ -2,8 +2,6 @@
 
 * Home
 
-***
-
 ## Jetpack
 * Compose
 
